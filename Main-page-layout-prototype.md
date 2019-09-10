@@ -1,1 +1,1 @@
-![Main-page-layout](https://imgur.com/HgDa9fY)
+![Study app - main page](https://user-images.githubusercontent.com/42192141/64580939-58f18580-d3dc-11e9-964f-816b21ffd92f.jpg)

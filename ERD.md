@@ -1,1 +1,1 @@
-![ERD](https://raw.githubusercontent.com/D202-Software-Process-Group-2/Study-Application/master/ERD%20D202%20Assignment.PNG)
+![ERD](https://raw.githubusercontent.com/D202-Software-Process-Group-2/Study-Application/master/Documentation/Images/ERD.jpg)
